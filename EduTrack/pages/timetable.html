@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Timetable - EduTrack</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="fancy-text">Timetable</h1>
+</header>
+
+<!-- NAVBAR (same as other pages) -->
+<nav>
+
+
+    <div class="nav-center">
+        <button onclick="goToHome()">Home</button>
+        <button onclick="goToPlanner()">Planner</button>
+        <button onclick="goToProgress()">Progress</button>
+        <button onclick="goToResources()">Resources</button>
+        <button onclick="goToTimetable()">Timetable</button>
+        <button onclick="goToTest()">Test</button>
+    </div>
+
+</nav>
+
+<section>
+
+    <h2>📅 Weekly Calendar</h2>
+
+    <div id="calendar"></div>
+
+    <h3>Tasks for Selected Date</h3>
+    <ul id="timetableList"></ul>
+
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", loadTimetable);
+</script>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+<script src="../js/main.js"></script>
+<script src="../js/timetable.js"></script>
+
+<footer class="footer">
+
+        <div class="footer-left">
+            <h3>EduTrack</h3>
+            <p>Your Smart Study Planner</p>
+        </div>
+
+        <div class="footer-center">
+            <a href="#">Home</a>
+            <a href="#">Planner</a>
+            <a href="#">Progress</a>
+            <a href="#">Resources</a>
+        </div>
+
+        <div class="footer-right">
+            <p>© 2026 EduTrack | Created by Team EduTracker</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

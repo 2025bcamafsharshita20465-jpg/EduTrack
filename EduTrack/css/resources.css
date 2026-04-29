@@ -1,0 +1,29 @@
+.resources {
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.nav-center button {
+    font-size: 14px;   /* smaller text */
+    margin: 0 8px;     /* less spacing */
+}
+
+#statusBadge {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #ff9800;
+}

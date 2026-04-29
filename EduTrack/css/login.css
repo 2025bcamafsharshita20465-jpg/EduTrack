@@ -1,0 +1,38 @@
+.login-container {
+    margin-top: 50px;
+}
+
+.login-container input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+}
+
+.login-container button {
+    margin: 10px;
+    width: 260px;
+}
+
+.forgot {
+    color: blue;
+    cursor: pointer;
+}
+
+.or {
+    margin: 10px;
+    font-weight: bold;
+}
+
+.google {
+    background-color: #db4437;
+}
+
+.facebook {
+    background-color: #4267B2;
+}
+
+.signup-text a {
+    color: green;
+    font-weight: bold;
+}

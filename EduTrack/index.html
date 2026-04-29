@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduTrack</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+    .fancy-text {
+        background-image: url('images/bg.jpg');
+    }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1 class="fancy-text">EduTrack</h1>
+        <p>Your Smart Study Planner</p>
+    </header>
+
+    <nav>
+
+        <!-- LEFT -->
+        <div class="nav-left">
+            <button class="profile-btn">👤</button>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+
+        <!-- CENTER -->
+        <div class="nav-center">
+            <button onclick="goToHome()">Home</button>
+            <button onclick="goToPlanner()">Planner</button>
+            <button onclick="goToProgress()">Progress</button>
+            <button onclick="goToResources()">Resources</button>
+            <button onclick="goToTimetable()">Timetable</button>
+            <button onclick="goToTest()">Test</button>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="nav-right">
+            <!-- ✅ FIXED FUNCTION NAME -->
+            <button class="dark-btn" onclick="toggleTheme()">🌙</button>
+        </div>
+
+    </nav>
+
+    <section class="hero">
+        <div class="hero-left">
+            <h1>Your Path to Educational Success</h1>
+            <p>
+                Organize your studies, track progress, and achieve your goals with EduTrack.
+            </p>
+        </div>
+
+        <div class="hero-right">
+            <img src="images/img4.jpg" alt="study">
+            <img src="images/img5.jpg" alt="graduation">
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Our Features</h2>
+
+        <div class="service-box">
+
+            <div class="service">
+                <span>01.</span>
+                <div>
+                    <h3>Study Planner</h3>
+                    <p>Plan your daily study tasks efficiently.</p>
+                </div>
+                <a href="pages/planner.html">Open →</a>
+            </div>
+
+            <div class="service">
+                <span>02.</span>
+                <div>
+                    <h3>Progress Tracker</h3>
+                    <p>Track your study performance easily.</p>
+                </div>
+                <a href="pages/progress.html">Open →</a>
+            </div>
+
+            <div class="service">
+                <span>03.</span>
+                <div>
+                    <h3>Study Resources</h3>
+                    <p>Access useful learning materials.</p>
+                </div>
+                <!-- ✅ FIXED TYPO -->
+                <a href="pages/resources.html">Open →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Start Your Smart Study Journey Today</h2>
+            <p>Plan better, track progress, and achieve your academic goals with EduTrack.</p>
+
+            <button onclick="location.href='pages/planner.html'" class="cta-btn">
+                Get Started
+            </button>
+        </div>
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-left">
+            <h3>EduTrack</h3>
+            <p>Your Smart Study Planner</p>
+        </div>
+
+        <div class="footer-center">
+            <a href="#">Home</a>
+            <a href="pages/planner.html">Planner</a>
+            <a href="pages/progress.html">Progress</a>
+            <a href="pages/resources.html">Resources</a>
+        </div>
+
+        <div class="footer-right">
+            <p>© 2026 EduTrack | Created by Team EduTracker</p>
+        </div>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Resources - EduTrack</title>
+
+    <script>
+    if (localStorage.getItem("theme") === "dark") {
+        document.body.className += " dark";
+    }
+    </script>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/resources.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+
+    <header>
+        <h1 class="fancy-text">Study Resources</h1>
+    </header>
+
+    <nav>
+
+        <!-- LEFT SIDE -->
+        <div class="nav-left">
+            <div id="authArea"></div>
+        </div>
+
+        <!-- CENTER -->
+        <div class="nav-center">
+            <button onclick="goToHome()">Home</button>
+            <button onclick="goToPlanner()">Planner</button>
+            <button onclick="goToProgress()">Progress</button>
+            <button onclick="goToResources()">Resources</button>
+            <button onclick="goToTimetable()">Timetable</button>
+            <button onclick="goToTest()">Test</button>
+        </div>
+
+    </nav>
+
+    <section class="resources">
+        <h2>Helpful Study Materials</h2>
+
+        <input type="text" id="resourceSearch" placeholder="🔍 Search resources..." onkeyup="searchResources()">
+
+        <select id="categoryFilter" onchange="filterResources()">
+            <option value="all">All</option>
+            <option value="study">Study</option>
+            <option value="video">Video</option>
+            <option value="notes">Notes</option>
+        </select>
+
+        <h2>📚 Study Resources</h2>
+
+        <!-- CN -->
+
+        <div class="resource" data-category="video">
+            <h4>Computer Networking</h4>
+            <p>Learn concepts easily</p>
+
+            <a href="https://www.youtube.com/watch?v=HcOc7P5BMi4" target="_blank">
+                <button>▶ Watch</button>
+            </a>
+
+            <button onclick="saveResource('Science Video','https://www.youtube.com/watch?v=HcOc7P5BMi4')">⭐ Save</button>
+        </div>
+
+
+        <!-- MATHEMATICS -->
+
+        <div class="resource" data-category="study">
+            <h4>Math Practice</h4>
+            <p>Practice problems and solutions</p>
+
+            <a href="https://www.khanacademy.org/math" target="_blank">
+                <button>📖 Open</button>
+            </a>
+
+            <button onclick="saveResource('Math Practice','https://www.khanacademy.org/math')">⭐ Save</button>
+        </div>
+
+
+        <!-- PREVIOUS YearPAPERS -->
+
+        <div class="resource" data-category="study">
+            <h4>Previous Year Papers</h4>
+            <p>Download past year question papers</p>
+
+            <a href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank">
+                <br>
+                <button>⬇ Download</button>
+            </a>
+
+            <button onclick="saveResource('Previous Papers','https://www.cbse.gov.in/cbsenew/question-paper.html')">⭐ Save</button>
+        </div>
+
+        <div class="resource" data-category="notes">
+            <h3>Operating System</h3>
+            <p>Useful study material for operating system</p>
+
+            <a href="https://www.khanacademy.org/math" target="_blank">
+                <button>📖 Open</button>
+            </a>
+
+            <button onclick="saveResource('chemistry Notes')">⭐ Save</button>
+        </div>
+
+        <div class="resource" data-category="video">
+            <h3>Software System</h3>
+            <p>Learn software system with videos</p>
+
+            <a href="https://www.youtube.com/watch?v=HcOc7P5BMi4" target="_blank">
+                <button>▶ Watch</button>
+            </a>
+
+            <button onclick="saveResource('Science Video')">⭐ Save</button>
+        </div>
+
+        <div class="resource" data-category="notes">
+            <h3>Soft Skills</h3>
+            <p>Grammar and writing guide</p>
+
+            <a href="https://www.englishclub.com/" target="_blank">
+                <button>📄 Open</button>
+            </a>
+
+            <button onclick="saveResource('English Notes')">⭐ Save</button>
+        </div>
+
+    </section>
+
+    
+
+    
+
+    <script src="../js/resources.js"></script>
+    <script src="../js/main.js"></script>
+
+    <footer class="footer">
+
+        <div class="footer-left">
+            <h3>EduTrack</h3>
+            <p>Your Smart Study Planner</p>
+        </div>
+
+        <div class="footer-center">
+            <a href="#">Home</a>
+            <a href="#">Planner</a>
+            <a href="#">Progress</a>
+            <a href="#">Resources</a>
+        </div>
+
+        <div class="footer-right">
+            <p>© 2026 EduTrack | Created by Team EduTracker</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daily Test</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="fancy-text">Daily Test</h1>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+
+    <div class="nav-center">
+        <button onclick="goToHome()">Home</button>
+        <button onclick="goToPlanner()">Planner</button>
+        <button onclick="goToProgress()">Progress</button>
+        <button onclick="goToResources()">Resources</button>
+        <button onclick="goToTimetable()">Timetable</button>
+        <button onclick="goToTest()">Test</button>
+    </div>
+
+</nav>
+
+<section>
+
+    <section>
+
+        <h2>📝 Weekly Mock Tests</h2>
+
+        <!-- TEST 1 -->
+        <div class="resource">
+            <h3>Soft Skills Mock Test</h3>
+            <p>Learn the concept easily</p>
+
+            <a href="https://www.indiabix.com/aptitude/questions-and-answers/" target="_blank">
+                <button>Start Test</button>
+            </a>
+        </div>
+
+        <!-- TEST 2 -->
+        <div class="resource">
+            <h3>Operating system Mock Test</h3>
+            <p>Test your operating system knowledge</p>
+
+            <a href="https://www.proprofs.com/quiz-school/topic/science" target="_blank">
+                <button>Start Test</button>
+            </a>
+        </div>
+
+        <!-- TEST 3 -->
+        <div class="resource">
+            <h3>Computer Networking Test</h3>
+            <p>Improve your skills</p>
+
+            <a href="https://www.gktoday.in/quizbase/" target="_blank">
+                <button>Start Test</button>
+            </a>
+        </div>
+
+        <div class="resource">
+            <h3>Math Test</h3>
+            <p>practice questions</p>
+
+            <a href="https://www.englishclub.com/esl-quizzes/" target="_blank">
+                <button>Start Test</button>
+            </a>
+        </div>
+
+    </section>
+
+    <h3>📊 Test History</h3>
+    <ul id="historyList"></ul>
+    <button onclick="clearHistory()">Clear History</button>
+    
+
+</section>
+
+<div id="footer"></div>
+
+<script src="../js/main.js"></script>
+<script src="../js/testHistory.js"></script>
+
+<footer class="footer">
+
+        <div class="footer-left">
+            <h3>EduTrack</h3>
+            <p>Your Smart Study Planner</p>
+        </div>
+
+        <div class="footer-center">
+            <a href="#">Home</a>
+            <a href="#">Planner</a>
+            <a href="#">Progress</a>
+            <a href="#">Resources</a>
+        </div>
+
+        <div class="footer-right">
+            <p>© 2026 EduTrack | Created by Team EduTracker</p>
+        </div>
+
+    </footer>
+
+    
+</body>
+</html>
